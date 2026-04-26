@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12+ system splash -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+
+        <!-- Make splash background transparent -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+
+        <!-- Android 12 splash controls -->
+        <item name="android:windowSplashScreenBackground">@android:color/transparent</item>
+
+        <!-- REMOVE app icon from splash -->
+        <item name="android:windowSplashScreenAnimatedIcon">@null</item>
+
+        <!-- Remove branding image -->
+        <item name="android:windowSplashScreenBrandingImage">@null</item>
+
+        <!-- Instantly exit splash -->
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+
+    </style>
+
+    <!-- Normal Flutter UI -->
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+
+</resources>

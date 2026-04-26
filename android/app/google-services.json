@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "20727440871",
+    "project_id": "medicine-app-3d707",
+    "storage_bucket": "medicine-app-3d707.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20727440871:android:40f20a1e0f2e80a4138942",
+        "android_client_info": {
+          "package_name": "com.developer.medicineapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzcxFfm3TAIxppsABK9MEHuo-UP9kqku4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20727440871:android:cb09d29b407f4434138942",
+        "android_client_info": {
+          "package_name": "com.example.medicine_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzcxFfm3TAIxppsABK9MEHuo-UP9kqku4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
