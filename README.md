@@ -257,3 +257,9 @@ firebase-config.js
 ---
 
 > 🚀 MediCare+ aims to improve medicine adherence and patient monitoring through real-time digital healthcare solutions.
+
+
+## 👩‍💻 Author
+
+**Rachana Hegde**
+🔗 GitHub: [https://github.com/Rachana-Hegde](https://github.com/Rachana-Hegde)
